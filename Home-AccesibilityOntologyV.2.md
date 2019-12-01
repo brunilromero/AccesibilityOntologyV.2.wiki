@@ -14,3 +14,5 @@ This work was conducted using Protégé 5.0.0
 
 Authors: Brunil D. Romero, María J. Rodríguez , María V. Hurtado, Hisham M. Haddad (2018)
 
+[download AccesiblityOntology V2](https://github.com/brunilromero/AccesibilityOntologyV.2/blob/master/AccessibilityOntology_v2.owl)
+
