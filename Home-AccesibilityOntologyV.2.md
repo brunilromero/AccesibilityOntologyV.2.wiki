@@ -13,3 +13,4 @@ This work was conducted using Protégé 5.0.0
 -Ontologies processed in 5188  ms by Hermit 1.8.3.413 
 
 Authors: Brunil D. Romero, María J. Rodríguez , María V. Hurtado, Hisham M. Haddad (2018)
+
