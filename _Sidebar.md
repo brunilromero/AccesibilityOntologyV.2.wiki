@@ -1,7 +1,0 @@
-HOME
-
-First step
-CQ1
-CQ2
-CQ3
-CQ4
