@@ -4,8 +4,8 @@ Esta ontología de Accesibilidad versión 2 fue diseñada reutilizando algunos r
 
 Éste trabajo fue llevado a cabo utilizando Protégé 5.0.0 y el razonador Hermit 1.8.3.413 
 
-A continuación se encuentra:
-1. Tutorial 
+A continuación se encuentra para su descarga:
+1. [Tutorial](https://github.com/brunilromero/AccesibilityOntologyV.2/blob/master/Tutorial.pdf)
 2. Fichero de la ontología [AccesibilityOntology.owl (V2)](https://github.com/brunilromero/AccesibilityOntologyV.2/blob/master/AccessibilityOntology_v2.owl)
 
 ***
