@@ -1,4 +1,4 @@
-# Bienvenido a la Wiki de AccesibilityOntologyV.2 !
+# Bienvenido a la Wiki de AccesibilityOntologyV.2
 
 Esta ontología de Accesibilidad versión 2 fue diseñada reutilizando algunos recursos de conocimiento como: ICF, User Impairment Ontology,  ADOLENA, ASK-IT, AEGIS/ACCESSIBLE ver 5.1, Affinto y Egonto. 
 
